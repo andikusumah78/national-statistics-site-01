@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ringkasan — DataNusa</title>
+<meta name="description" content="DataNusa — statistik Indonesia: penduduk, ekonomi, kesehatan, pendidikan, dan daerah, dengan angka resmi BPS beserta sumber dan tahunnya.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/overview"><span class="brand-mark" aria-hidden="true">DN</span><span class="brand-text"><strong>DataNusa</strong><small>Statistik Indonesia</small></span></a>
+    <nav class="site-nav" aria-label="Navigasi utama">
+      <a class="nav-link" data-route="overview" href="#/overview">Ringkasan</a>
+      <a class="nav-link" data-route="population" href="#/population">Penduduk</a>
+      <a class="nav-link" data-route="economy" href="#/economy">Ekonomi</a>
+      <a class="nav-link" data-route="health" href="#/health">Kesehatan</a>
+      <a class="nav-link" data-route="education" href="#/education">Pendidikan</a>
+      <a class="nav-link" data-route="regions" href="#/regions">Daerah</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>DataNusa</strong> — situs statistik Indonesia yang dibuat mandiri. Angka-angka di situs ini bersumber dari publikasi resmi Badan Pusat Statistik (BPS), Kementerian Keuangan, Kementerian Kesehatan, dan BPJS Kesehatan; tiap angka mencantumkan sumber dan tahunnya.</p>
+    <p class="fineprint">DataNusa bukan situs resmi BPS dan tidak berafiliasi dengan BPS. Angka provinsi dibulatkan ke 0,1 juta jiwa. Tahun acuan utama: 2024. Diperbarui November 2026.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
